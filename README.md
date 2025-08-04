@@ -1,3 +1,19 @@
+# This is a forked repository
+
+👉 This repository is here **only** for the
+[Mastodon Benchmark project and its repository](https://github.com/mastodon-sc/mastodon-benchmark).
+
+The benchmark requires a couple of small code additions that echo back to the benchmark code
+whenever rendering request is finished.
+
+This forked repository features a `mastodon-benchmark` branch that
+
+- Branches off from a commit that delivered the current version of the official BigDataViewer in Fiji,
+- Hosts extra commits that implement the benchmark-specific code additions.
+
+
+---
+
 [![](https://github.com/bigdataviewer/bigdataviewer-core/actions/workflows/build-main.yml/badge.svg)](https://github.com/bigdataviewer/bigdataviewer-core/actions/workflows/build-main.yml)
 [![developer chat](https://img.shields.io/badge/zulip-join_chat-brightgreen.svg)](https://imagesc.zulipchat.com/#narrow/stream/327326-BigDataViewer)
 
